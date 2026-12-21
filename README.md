@@ -27,5 +27,3 @@ Users can filter by Time Period, Country and Product to get detailed insights.
 2. Open it in Power BI Desktop
 3. Use slicers to filter the data
 
-## 📸 Dashboard Preview
-![Dashboard](dashboard.png)
